@@ -23,6 +23,3 @@ Systems Engineering student at Universidad de los Andes (ULA) in Mérida, Venezu
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
 
-## Contact
-
-isaacmontescsdg@gmail.com
