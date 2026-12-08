@@ -25,4 +25,4 @@ Systems Engineering student at Universidad de los Andes (ULA) in Mérida, Venezu
 
 ## Contact
 
-[![Email](https://img.shields.io/badge/isaacmontescsdg%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:isaacmontescsdg@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:isaacmontescsdg@gmail.com)
